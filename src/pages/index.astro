@@ -1,0 +1,36 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/react/Nav';
+import Hero from '../components/react/Hero';
+import Slogan from '../components/react/Slogan';
+import EquiCore from '../components/react/EquiCore';
+import Book from '../components/react/Book';
+import About from '../components/react/About';
+import Contact from '../components/react/Contact';
+import Footer from '../components/react/Footer';
+---
+
+<Layout>
+  <Nav client:load />
+  <main>
+    <section id="hero">
+      <Hero client:load />
+    </section>
+
+    <section id="metodo">
+      <Slogan client:visible />
+    </section>
+
+    <section id="equicore">
+      <EquiCore client:visible />
+    </section>
+
+    <section id="livro">
+      <Book client:visible />
+    </section>
+
+    <About client:visible />
+    <Contact client:visible />
+  </main>
+  <Footer client:visible />
+</Layout>
